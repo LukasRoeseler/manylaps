@@ -1,0 +1,101 @@
+{
+ "c5r": {
+  "label": "Corvette C5-R (LS1.R 7.0 V8, Cross-Plane)",
+  "cylinders": 8,
+  "source": "vollständig synthetisiert (Modell nach engine-sim, MIT)",
+  "crackle": 0.59,
+  "turbo": false,
+  "loops": {
+   "idle": {
+    "file": "c5r_idle.ogg",
+    "baseRpm": 1050,
+    "firingHz": 70.0,
+    "seconds": 2.0571,
+    "load": 1.0
+   },
+   "low": {
+    "file": "c5r_low.ogg",
+    "baseRpm": 1997,
+    "firingHz": 133.1,
+    "seconds": 1.983,
+    "load": 1.0
+   },
+   "mid": {
+    "file": "c5r_mid.ogg",
+    "baseRpm": 3800,
+    "firingHz": 253.3,
+    "seconds": 1.9895,
+    "load": 1.0
+   },
+   "high": {
+    "file": "c5r_high.ogg",
+    "baseRpm": 6400,
+    "firingHz": 426.7,
+    "seconds": 2.0063,
+    "load": 1.0
+   },
+   "over": {
+    "file": "c5r_over.ogg",
+    "baseRpm": 3800,
+    "firingHz": 253.3,
+    "seconds": 1.9895,
+    "load": 0.0
+   }
+  },
+  "idleRpm": 1050,
+  "limiterRpm": 6800
+ },
+ "sd_v5r": {
+  "label": "Speed Dreams: Vulture V5.R (7,0 l V8)",
+  "cylinders": 8,
+  "source": "Aufnahme aus Speed Dreams 2.4 (data/cars/models/ls1-vulture-v5r/v5r-v8.wav): Speed-Dreams-Team (ls1-vulture-v5r), Free Art License 1.3 (artlibre.org/licence/lal/en)",
+  "crackle": 0.5,
+  "turbo": false,
+  "loops": {
+   "idle": {
+    "file": "sd_v5r_idle.ogg",
+    "baseRpm": 1000,
+    "firingHz": 66.7,
+    "seconds": 12.3068,
+    "load": 1.0
+   },
+   "low": {
+    "file": "sd_v5r_low.ogg",
+    "baseRpm": 1612,
+    "firingHz": 107.5,
+    "seconds": 7.6345,
+    "load": 1.0
+   },
+   "low2": {
+    "file": "sd_v5r_low2.ogg",
+    "baseRpm": 2598,
+    "firingHz": 173.2,
+    "seconds": 4.7371,
+    "load": 1.0
+   },
+   "mid": {
+    "file": "sd_v5r_mid.ogg",
+    "baseRpm": 4188,
+    "firingHz": 279.2,
+    "seconds": 2.9386,
+    "load": 1.0
+   },
+   "high": {
+    "file": "sd_v5r_high.ogg",
+    "baseRpm": 6750,
+    "firingHz": 450.0,
+    "seconds": 1.8232,
+    "load": 1.0
+   },
+   "over": {
+    "file": "sd_v5r_over.ogg",
+    "baseRpm": 2598,
+    "firingHz": 173.2,
+    "seconds": 4.7371,
+    "load": 0.0
+   }
+  },
+  "idleRpm": 1000,
+  "limiterRpm": 6750
+ }
+}
