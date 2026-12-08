@@ -11,35 +11,45 @@
     "baseRpm": 1050,
     "firingHz": 70.0,
     "seconds": 2.0571,
-    "load": 1.0
+    "load": 1.0,
+    "samples": 45360,
+    "rate": 22050
    },
    "low": {
     "file": "c5r_low.ogg",
     "baseRpm": 1997,
     "firingHz": 133.1,
     "seconds": 1.983,
-    "load": 1.0
+    "load": 1.0,
+    "samples": 43725,
+    "rate": 22050
    },
    "mid": {
     "file": "c5r_mid.ogg",
     "baseRpm": 3800,
     "firingHz": 253.3,
     "seconds": 1.9895,
-    "load": 1.0
+    "load": 1.0,
+    "samples": 43868,
+    "rate": 22050
    },
    "high": {
     "file": "c5r_high.ogg",
     "baseRpm": 6400,
     "firingHz": 426.7,
     "seconds": 2.0063,
-    "load": 1.0
+    "load": 1.0,
+    "samples": 44238,
+    "rate": 22050
    },
    "over": {
     "file": "c5r_over.ogg",
     "baseRpm": 3800,
     "firingHz": 253.3,
     "seconds": 1.9895,
-    "load": 0.0
+    "load": 0.0,
+    "samples": 43868,
+    "rate": 22050
    }
   },
   "idleRpm": 1050,
@@ -57,42 +67,54 @@
     "baseRpm": 1000,
     "firingHz": 66.7,
     "seconds": 12.3068,
-    "load": 1.0
+    "load": 1.0,
+    "samples": 271365,
+    "rate": 22050
    },
    "low": {
     "file": "sd_v5r_low.ogg",
     "baseRpm": 1612,
     "firingHz": 107.5,
     "seconds": 7.6345,
-    "load": 1.0
+    "load": 1.0,
+    "samples": 168341,
+    "rate": 22050
    },
    "low2": {
     "file": "sd_v5r_low2.ogg",
     "baseRpm": 2598,
     "firingHz": 173.2,
     "seconds": 4.7371,
-    "load": 1.0
+    "load": 1.0,
+    "samples": 104452,
+    "rate": 22050
    },
    "mid": {
     "file": "sd_v5r_mid.ogg",
     "baseRpm": 4188,
     "firingHz": 279.2,
     "seconds": 2.9386,
-    "load": 1.0
+    "load": 1.0,
+    "samples": 64796,
+    "rate": 22050
    },
    "high": {
     "file": "sd_v5r_high.ogg",
     "baseRpm": 6750,
     "firingHz": 450.0,
     "seconds": 1.8232,
-    "load": 1.0
+    "load": 1.0,
+    "samples": 40202,
+    "rate": 22050
    },
    "over": {
     "file": "sd_v5r_over.ogg",
     "baseRpm": 2598,
     "firingHz": 173.2,
     "seconds": 4.7371,
-    "load": 0.0
+    "load": 0.0,
+    "samples": 104452,
+    "rate": 22050
    }
   },
   "idleRpm": 1000,
