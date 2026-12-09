@@ -1,1 +1,1 @@
-Built from LukasRoeseler/btsr commit 857eaca8 on 2026-12-08 with tools/build_manylaps.py and tools/manylaps_export.py.
+Built from LukasRoeseler/btsr commit c98ad8cb on 2026-12-09 with tools/build_manylaps.py and tools/manylaps_export.py.
